@@ -1,3 +1,5 @@
+![Password Strength Checker](assets/Password-strength-checker.jpg)
+
 # Password Strength Checker
 
 A Python program that assesses password strength based on length, character types, and special characters, with tips for creating secure passwords.
