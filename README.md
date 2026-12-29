@@ -1,71 +1,16 @@
-<div align="center">
+# Password Strength Checker
 
-# 🔑 PASSWORD STRENGTH CHECKER
+A Python program that assesses password strength based on length, character types, and special characters, with tips for creating secure passwords.
 
-```text
-$ python Task3.py
-[+] length check      : 8+ characters
-[+] case check        : upper + lower
-[+] digit check       : numbers present
-[+] special check     : symbols present
-[+] verdict           : weak / medium / strong
-```
+## Features
+- Checks length (8+ characters), uppercase/lowercase, digits, and special characters
+- Rates the password strength level
+- Gives quick tips for creating secure passwords
 
-**Most breaches start with a weak password.**
-This tool tells you exactly how weak yours is.
-
-</div>
-
----
-
-## `> what_it_does`
-
-- Scores a password against 4 criteria: length, mixed case, digits, special characters
-- Classifies strength level from the criteria met
-- Gives practical tips for building stronger passwords
-- Simple, fast command-line interface
-
-## `> criteria`
-
-```text
-[ ] length >= 8 characters
-[ ] uppercase + lowercase letters
-[ ] at least one digit
-[ ] at least one special character  !@#$%^&*
-```
-
-4/4 = strong. Anything less, the tool tells you what is missing.
-
-## `> run_it`
-
+## Usage
 ```bash
 python Task3.py
 ```
 
-No dependencies. Pure Python (`re` module).
-
-## `> stack`
-
-```text
-language : Python 3
-concept  : password policy, regex validation
-origin   : Prodigy InfoTech cybersecurity internship task
-```
-
-## `> scope`
-
-```text
-mode : DEFENSIVE
-```
-
-Check your own passwords before an attacker does.
-
----
-
-<div align="center">
-
-```text
-PASSWORD CHECKER :: weak passwords are open doors
-```
-
-</div>
+## Note
+Educational project (Prodigy InfoTech internship).
